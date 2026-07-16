@@ -1,0 +1,47 @@
+body{
+  text-align: center;
+}
+nav{
+  text-align: right;
+}
+.nav{
+  text-decoration: none;
+  color: red;
+  margin: 10px;
+  
+}
+
+p{
+  font-family: Arial, Helvetica, sans-serif;
+}
+ul{
+  margin: 0;
+  padding: 10px;
+  background-color: blue;
+  color: white;
+  
+}
+h1{
+    color: royalblue;
+}
+h1:hover{
+  transform: scale(1.1);
+}
+.img{
+  width: 300px;
+  display: block;
+}
+
+.mobiles{
+  display: flex;
+}
+h5:hover{
+    transform: scale(1.1);
+}
+body{
+  background-color: black;
+  color: white;
+}
+.bg{
+  background-color: black;
+}
